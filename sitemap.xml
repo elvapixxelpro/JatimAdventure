@@ -31,8 +31,18 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jatimadventure.id/detail-blog.html</loc>
+    <loc>https://jatimadventure.id/panduan-wisata-jawa-timur.html</loc>
     <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jatimadventure.id/rekomendasi-wisata-jawa-timur.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jatimadventure.id/tips-travelling-jawa-timur.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
