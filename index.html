@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JatimAdventure — Provider Outbound & Team Building Jawa Timur</title>
+  <meta name="description" content="Provider outbound terbaik di Jawa Timur (Batu, Malang, Trawas, Pacet, Bromo). Paket team building, rafting, offroad, dan gathering perusahaan." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link href="assets/css/style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-compass-fill text-accent"></i> JatimAdventure
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Beranda</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tentang-kami.html">Tentang Kami</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="paket.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Paket
+            </a>
+            <ul class="dropdown-menu dropdown-menu-custom">
+              <li><a class="dropdown-item" href="paket.html"><i class="bi bi-grid me-2 text-primary-custom"></i>Semua Jenis Outbound</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="paket.html?kategori=outbound"><i class="bi bi-people me-2 text-primary-custom"></i>Outbound & Team Building</a></li>
+              <li><a class="dropdown-item" href="paket.html?kategori=adventure"><i class="bi bi-water me-2 text-primary-custom"></i>Adventure & Watersport</a></li>
+              <li><a class="dropdown-item" href="paket.html?kategori=gathering"><i class="bi bi-tree me-2 text-primary-custom"></i>Camping & Gathering</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="galeri.html">Galeri</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="blog.html">Blog</a>
+          </li>
+        </ul>
+        <div class="d-flex justify-content-center">
+          <a href="https://wa.me/6282211221909?text=Halo%20JatimAdventure,%20saya%20ingin%20konsultasi%20paket%20outbound" target="_blank" class="btn btn-accent">
+            <i class="bi bi-whatsapp me-1"></i> Konsultasi Gratis
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="section-badge"><i class="bi bi-geo-alt-fill me-1"></i> Batu • Malang • Trawas • Bromo</span>
+          <h1 class="hero-title">Bangun Sinergi Tim Lebih Solid di Alam Terbuka Jawa Timur</h1>
+          <p class="hero-subtitle">
+            Kami merancang program outbound, team building, rafting, hingga offroad yang seru, aman, dan berdampak nyata bagi kekompakan perusahaan, instansi, maupun komunitas Anda.
+          </p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+            <a href="paket.html" class="btn btn-primary-custom">
+              Lihat Paket Outbound <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+            <a href="https://wa.me/6282211221909?text=Halo%20Admin%20JatimAdventure,%20saya%20ingin%20tanya%20jadwal%20outbound" target="_blank" class="btn btn-outline-primary-custom">
+              <i class="bi bi-whatsapp me-1"></i> Hubungi Admin
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=80" alt="Kegiatan Outbound Team Building Jawa Timur" class="hero-image" />
+            <div class="hero-floating-badge">
+              <div class="bg-primary-soft text-primary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 44px; height: 44px;">
+                <i class="bi bi-award-fill fs-5"></i>
+              </div>
+              <div class="text-start">
+                <div class="fw-bold text-dark">500+ Event Sukses</div>
+                <small class="text-muted">Trainer Bersertifikat BNSP</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profil Singkat -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80" alt="Profil JatimAdventure" class="img-fluid rounded-4 shadow-sm w-100" style="height: 360px; object-fit: cover;" />
+        </div>
+        <div class="col-lg-7">
+          <span class="section-badge">Profil Singkat</span>
+          <h2 class="mb-3">Partner Terpercaya Outbound & Gathering di Jawa Timur</h2>
+          <p class="text-muted lh-lg mb-4">
+            <strong>JatimAdventure</strong> adalah provider outbound profesional yang berbasis di Malang Raya dan melayani berbagai destinasi unggulan Jawa Timur seperti Kota Batu, Trawas, Pacet, hingga kawasan Taman Nasional Bromo Tengger Semeru.
+          </p>
+          <p class="text-muted lh-lg mb-4">
+            Dengan pendekatan <em>experiential learning</em>, setiap permainan dan tantangan dirancang khusus untuk melatih komunikasi, kepemimpinan, dan kerja sama tim dalam suasana alam yang menyegarkan.
+          </p>
+          <a href="tentang-kami.html" class="btn btn-outline-primary-custom">
+            Kenali Kami Lebih Dekat <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keunggulan Kami -->
+  <section class="section-padding bg-light-custom">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 650px;">
+        <span class="section-badge">Keunggulan Kami</span>
+        <h2>Mengapa Memilih JatimAdventure?</h2>
+        <p class="text-muted">Komitmen kami adalah menghadirkan pengalaman outbound yang berkesan, aman, dan sesuai tujuan acara Anda.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card-custom p-4">
+            <div class="feature-icon-box"><i class="bi bi-shield-check"></i></div>
+            <h5 class="mb-2">Safety First & Teruji</h5>
+            <p class="text-muted small mb-0">Peralatan berstandar tinggi dan prosedur keamanan ketat di setiap aktivitas darat maupun air.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card-custom p-4">
+            <div class="feature-icon-box"><i class="bi bi-person-badge"></i></div>
+            <h5 class="mb-2">Trainer Bersertifikat</h5>
+            <p class="text-muted small mb-0">Dipandu oleh fasilitator berpengalaman dan bersertifikat resmi yang komunikatif serta energik.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card-custom p-4">
+            <div class="feature-icon-box"><i class="bi bi-sliders"></i></div>
+            <h5 class="mb-2">Program Custom</h5>
+            <p class="text-muted small mb-0">Konsep acara, durasi, dan jenis permainan dapat disesuaikan dengan kebutuhan serta anggaran tim.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card-custom p-4">
+            <div class="feature-icon-box"><i class="bi bi-geo-alt"></i></div>
+            <h5 class="mb-2">Lokasi Strategis</h5>
+            <p class="text-muted small mb-0">Pilihan venue terbaik di Batu, Malang, Trawas, Pacet, hingga Bromo dengan fasilitas lengkap.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paket Populer -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3">
+        <div>
+          <span class="section-badge">Paket Populer</span>
+          <h2 class="mb-1">Pilihan Paket Outbound Favorit</h2>
+          <p class="text-muted mb-0">Dirancang untuk perusahaan, instansi pemerintah, sekolah, maupun komunitas.</p>
+        </div>
+        <a href="paket.html" class="btn btn-outline-primary-custom">Lihat Semua Paket</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card-custom d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="Paket Team Building Batu Malang" class="card-img-top-custom" />
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge bg-primary-soft text-primary-custom">Batu & Trawas</span>
+                <span class="fw-bold text-accent">Mulai Rp 150rb/pax</span>
+              </div>
+              <h5 class="mb-2">Team Building & Fun Games</h5>
+              <p class="text-muted small mb-4 flex-grow-1">Program penguatan kerja sama tim, ice breaking, dan simulasi kepemimpinan di alam terbuka.</p>
+              <a href="detail-paket.html?paket=team-building" class="btn btn-primary-custom w-100">Detail Paket</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-custom d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=800&q=80" alt="Paket Rafting Sungai Jawa Timur" class="card-img-top-custom" />
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge bg-primary-soft text-primary-custom">Pacet & Kasembon</span>
+                <span class="fw-bold text-accent">Mulai Rp 225rb/pax</span>
+              </div>
+              <h5 class="mb-2">Rafting & River Tubing</h5>
+              <p class="text-muted small mb-4 flex-grow-1">Pacu adrenalin menyusuri jeram sungai Jawa Timur dengan pemandu profesional dan perlengkapan lengkap.</p>
+              <a href="detail-paket.html?paket=rafting" class="btn btn-primary-custom w-100">Detail Paket</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-custom d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=800&q=80" alt="Paket Offroad Bromo dan Coban" class="card-img-top-custom" />
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge bg-primary-soft text-primary-custom">Bromo & Coban Talun</span>
+                <span class="fw-bold text-accent">Mulai Rp 350rb/pax</span>
+              </div>
+              <h5 class="mb-2">Offroad Jeep Adventure</h5>
+              <p class="text-muted small mb-4 flex-grow-1">Jelajahi jalur hutan pinus dan lautan pasir menggunakan Jeep 4x4 bersama tim Anda.</p>
+              <a href="detail-paket.html?paket=offroad" class="btn btn-primary-custom w-100">Detail Paket</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimoni -->
+  <section class="section-padding bg-light-custom">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 600px;">
+        <span class="section-badge">Testimoni</span>
+        <h2>Apa Kata Klien Kami?</h2>
+        <p class="text-muted">Kepercayaan dari berbagai perusahaan dan instansi di Jawa Timur adalah kebanggaan kami.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card-custom p-4">
+            <div class="text-accent mb-3">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="text-muted small mb-4">"Acaranya sangat seru dan terorganisir dengan baik. Tim kami jadi lebih kompak setelah ikut team building di Batu bersama JatimAdventure."</p>
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=150&q=80" alt="Budi Santoso" class="rounded-circle" style="width: 48px; height: 48px; object-fit: cover;" />
+              <div>
+                <h6 class="mb-0">Budi Santoso</h6>
+                <small class="text-muted">HRD PT Maju Jaya Surabaya</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-custom p-4">
+            <div class="text-accent mb-3">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="text-muted small mb-4">"Rafting di Pacet benar-benar memacu adrenalin tapi tetap terasa aman karena guide-nya sangat sigap dan ramah. Recommended!"</p>
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80" alt="Siti Rahmawati" class="rounded-circle" style="width: 48px; height: 48px; object-fit: cover;" />
+              <div>
+                <h6 class="mb-0">Siti Rahmawati</h6>
+                <small class="text-muted">Komunitas Malang Runners</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-custom p-4">
+            <div class="text-accent mb-3">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="text-muted small mb-4">"Dari konsultasi awal hingga hari-H sangat responsif. Offroad di Coban Talun jadi momen terbaik gathering tahunan kami."</p>
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&q=80" alt="Andi Wijaya" class="rounded-circle" style="width: 48px; height: 48px; object-fit: cover;" />
+              <div>
+                <h6 class="mb-0">Andi Wijaya</h6>
+                <small class="text-muted">Manager Bank Nusantara</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Dropdown -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="text-center mb-5">
+            <span class="section-badge">FAQ</span>
+            <h2>Pertanyaan yang Sering Diajukan</h2>
+            <p class="text-muted">Temukan jawaban cepat seputar layanan outbound kami di Jawa Timur.</p>
+          </div>
+          <div class="accordion accordion-custom" id="faqHome">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">
+                  Berapa minimal jumlah peserta untuk memesan paket outbound?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqHome">
+                <div class="accordion-body text-muted">
+                  Minimal peserta untuk paket reguler adalah 20 orang. Namun, untuk grup kecil di bawah 20 orang tetap bisa kami layani dengan penyesuaian konsep acara.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  Di mana saja lokasi outbound yang tersedia?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqHome">
+                <div class="accordion-body text-muted">
+                  Kami melayani berbagai lokasi populer di Jawa Timur seperti Kota Batu, Coban Rondo, Coban Talun, Trawas, Pacet, Kasembon, hingga kawasan Bromo.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  Apakah harga paket sudah termasuk makan dan dokumentasi?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqHome">
+                <div class="accordion-body text-muted">
+                  Ya, sebagian besar paket kami sudah termasuk makan siang, snack, air mineral, serta dokumentasi foto/video. Detail fasilitas dapat disesuaikan dengan kebutuhan Anda.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  Bagaimana sistem pemesanan dan pembayarannya?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqHome">
+                <div class="accordion-body text-muted">
+                  Anda dapat menghubungi admin kami via WhatsApp untuk konsultasi jadwal dan konsep. Setelah kesepakatan, dilakukan pembayaran DP sebesar 30% dan pelunasan pada hari-H kegiatan.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                  Apakah bisa memesan paket custom sesuai kebutuhan perusahaan?
+                </button>
+              </h2>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqHome">
+                <div class="accordion-body text-muted">
+                  Tentu bisa. Kami siap menyusun rundown, jenis permainan, hingga kombinasi wisata (seperti outbound + rafting atau offroad) sesuai target dan anggaran perusahaan Anda.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section-padding pt-0">
+    <div class="container">
+      <div class="cta-section text-center text-lg-start">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <h2 class="mb-2">Siap Mengadakan Outbound Seru untuk Tim Anda?</h2>
+            <p class="mb-0 opacity-75">Konsultasikan tanggal, lokasi, dan konsep acara Anda bersama tim kami secara gratis.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="https://wa.me/6282211221909?text=Halo%20JatimAdventure,%20saya%20ingin%20konsultasi%20acara%20outbound" target="_blank" class="btn btn-accent btn-lg">
+              <i class="bi bi-whatsapp me-2"></i> Hubungi Kami Sekarang
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-4">
+          <h5 class="d-flex align-items-center gap-2">
+            <i class="bi bi-compass-fill text-accent"></i> JatimAdventure
+          </h5>
+          <p class="small lh-lg">
+            Provider outbound & team building terpercaya di Jawa Timur. Menghadirkan pengalaman alam terbuka yang aman, seru, dan berdampak bagi tim Anda.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Navigasi</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+            <li><a href="paket.html">Paket Outbound</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Jenis Outbound</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="detail-paket.html?paket=team-building">Team Building</a></li>
+            <li><a href="detail-paket.html?paket=rafting">Rafting & Tubing</a></li>
+            <li><a href="detail-paket.html?paket=offroad">Offroad Bromo & Coban</a></li>
+            <li><a href="detail-paket.html?paket=camping">Camping & Gathering</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>Kontak Kami</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><i class="bi bi-geo-alt me-2 text-accent"></i> Jl. Raya Selecta No. 45, Batu, Jawa Timur</li>
+            <li><i class="bi bi-whatsapp me-2 text-accent"></i> +62-822-1122-1909</li>
+            <li><i class="bi bi-envelope me-2 text-accent"></i> halo@jatimadventure.id</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary opacity-25" />
+      <div class="text-center small opacity-75">
+        &copy; 2026 JatimAdventure. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top & WhatsApp -->
+  <div class="floating-actions">
+    <button id="backToTop" class="btn-float-top" title="Kembali ke atas" aria-label="Kembali ke atas">
+      <i class="bi bi-arrow-up fs-5"></i>
+    </button>
+    <a href="https://wa.me/6282211221909?text=Halo%20JatimAdventure,%20saya%20ingin%20bertanya%20tentang%20paket%20outbound" target="_blank" class="btn-float-wa" title="Chat WhatsApp" aria-label="Chat WhatsApp">
+      <i class="bi bi-whatsapp fs-3"></i>
+    </a>
+  </div>
+
+  <!-- Bootstrap 5.3 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri Kegiatan — JatimAdventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="assets/css/style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-compass-fill text-accent"></i> JatimAdventure</a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang-kami.html">Tentang Kami</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="paket.html" role="button" data-bs-toggle="dropdown">Paket</a>
+            <ul class="dropdown-menu dropdown-menu-custom">
+              <li><a class="dropdown-item" href="paket.html"><i class="bi bi-grid me-2 text-primary-custom"></i>Semua Jenis Outbound</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="paket.html?kategori=outbound"><i class="bi bi-people me-2 text-primary-custom"></i>Outbound & Team Building</a></li>
+              <li><a class="dropdown-item" href="paket.html?kategori=adventure"><i class="bi bi-water me-2 text-primary-custom"></i>Adventure & Watersport</a></li>
+              <li><a class="dropdown-item" href="paket.html?kategori=gathering"><i class="bi bi-tree me-2 text-primary-custom"></i>Camping & Gathering</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        </ul>
+        <div class="d-flex justify-content-center">
+          <a href="https://wa.me/6282211221909?text=Halo%20JatimAdventure,%20saya%20ingin%20konsultasi%20paket%20outbound" target="_blank" class="btn btn-accent">
+            <i class="bi bi-whatsapp me-1"></i> Konsultasi Gratis
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header + Breadcrumb -->
+  <header class="page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb breadcrumb-custom">
+          <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Galeri</li>
+        </ol>
+      </nav>
+      <h1 class="mb-2">Galeri Kegiatan Outbound</h1>
+      <p class="mb-0 opacity-75">Dokumentasi keseruan berbagai event outbound di Batu, Malang, Trawas, dan Bromo.</p>
+    </div>
+  </header>
+
+  <!-- Gallery Grid -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <!-- Search Bar -->
+      <div class="row justify-content-center mb-5">
+        <div class="col-md-8 col-lg-6">
+          <div class="input-group input-group-lg shadow-sm rounded-pill overflow-hidden border">
+            <span class="input-group-text bg-white border-0 ps-4"><i class="bi bi-search text-muted"></i></span>
+            <input type="text" id="galeriSearchInput" class="form-control border-0 shadow-none" placeholder="Cari kegiatan outbound atau lokasi (misal: Batu, Rafting, Bromo)..." aria-label="Cari galeri outbound" />
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 galeri-card-item" data-title="Team Building PT Maju Jaya" data-location="Coban Rondo, Batu" data-full-desc="Kegiatan Team Building bersama 80 peserta dari PT Maju Jaya ini dilaksanakan di kawasan hutan pinus Coban Rondo, Batu. Program dirancang dengan pendekatan experiential learning yang memadukan ice breaking, simulasi komunikasi, problem solving, serta evaluasi bersama trainer bersertifikat BNSP. Suasana sejuk pegunungan membuat seluruh peserta tetap antusias dari pagi hingga penutupan acara.">
+          <div class="card-custom galeri-clickable" style="cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=80" alt="Team Building Batu" class="card-img-top-custom" />
+            <div class="p-3">
+              <h6 class="mb-1">Team Building PT Maju Jaya</h6>
+              <a href="https://www.google.com/maps/search/?api=1&query=Coban+Rondo,+Batu,+Jawa+Timur" target="_blank" onclick="event.stopPropagation();" class="small text-primary-custom text-decoration-none d-inline-block mb-2 fw-medium"><i class="bi bi-geo-alt me-1"></i>Coban Rondo, Batu <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>
+              <p class="text-muted small mb-0">Kegiatan penguatan kerja sama tim dan komunikasi efektif bersama 80 peserta perusahaan.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 galeri-card-item" data-title="Rafting Sungai Kromong" data-location="Pacet, Mojokerto" data-full-desc="Petualangan arung jeram di Sungai Kromong, Pacet, Mojokerto menjadi pilihan favorit bagi tim yang menyukai tantangan adrenalin. Dengan panjang pengarungan sekitar 5 km dan jeram grade II-III, setiap perahu didampingi oleh skipper profesional, dilengkapi helm, pelampung, serta tim rescue yang siaga di titik-titik strategis untuk menjamin keamanan maksimal.">
+          <div class="card-custom galeri-clickable" style="cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=800&q=80" alt="Rafting Pacet" class="card-img-top-custom" />
+            <div class="p-3">
+              <h6 class="mb-1">Rafting Sungai Kromong</h6>
+              <a href="https://www.google.com/maps/search/?api=1&query=Pacet,+Mojokerto,+Jawa+Timur" target="_blank" onclick="event.stopPropagation();" class="small text-primary-custom text-decoration-none d-inline-block mb-2 fw-medium"><i class="bi bi-geo-alt me-1"></i>Pacet, Mojokerto <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>
+              <p class="text-muted small mb-0">Petualangan arung jeram seru menyusuri aliran sungai jernih dengan pemandu bersertifikat.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 galeri-card-item" data-title="Offroad Jeep Adventure" data-location="Bromo & Coban Talun" data-full-desc="Ekspedisi Offroad Jeep 4x4 ini mengajak peserta menaklukkan jalur tanah berbatu, tanjakan terjal, dan hutan pinus di Coban Talun hingga kawasan lautan pasir Bromo. Selain memacu adrenalin, peserta juga diajak berhenti di beberapa spot foto ikonik dengan latar belakang pegunungan Jawa Timur yang menakjubkan.">
+          <div class="card-custom galeri-clickable" style="cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=800&q=80" alt="Offroad Bromo" class="card-img-top-custom" />
+            <div class="p-3">
+              <h6 class="mb-1">Offroad Jeep Adventure</h6>
+              <a href="https://www.google.com/maps/search/?api=1&query=Coban+Talun,+Batu,+Jawa+Timur" target="_blank" onclick="event.stopPropagation();" class="small text-primary-custom text-decoration-none d-inline-block mb-2 fw-medium"><i class="bi bi-geo-alt me-1"></i>Bromo & Coban Talun <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>
+              <p class="text-muted small mb-0">Jelajah jalur hutan pinus dan lautan pasir Bromo menggunakan armada Jeep 4x4.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 galeri-card-item" data-title="Family Gathering & Camping" data-location="Trawas, Mojokerto" data-full-desc="Program Family Gathering & Camping di Trawas menghadirkan kehangatan kebersamaan di alam terbuka. Peserta menginap di tenda dome yang nyaman, menikmati malam api unggun dengan sajian BBQ dinner dan akustik musik, lalu dilanjutkan dengan senam pagi serta fun games ringan yang ramah untuk anak-anak maupun orang dewasa.">
+          <div class="card-custom galeri-clickable" style="cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80" alt="Camping Trawas" class="card-img-top-custom" />
+            <div class="p-3">
+              <h6 class="mb-1">Family Gathering & Camping</h6>
+              <a href="https://www.google.com/maps/search/?api=1&query=Trawas,+Mojokerto,+Jawa+Timur" target="_blank" onclick="event.stopPropagation();" class="small text-primary-custom text-decoration-none d-inline-block mb-2 fw-medium"><i class="bi bi-geo-alt me-1"></i>Trawas, Mojokerto <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>
+              <p class="text-muted small mb-0">Malam keakraban keluarga besar dengan api unggun, BBQ dinner, dan fun games pagi.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 galeri-card-item" data-title="Fun Games & Ice Breaking" data-location="Selecta, Kota Batu" data-full-desc="Sesi Fun Games & Ice Breaking di Taman Rekreasi Selecta dirancang khusus untuk mencairkan suasana kaku antar divisi. Melalui permainan-permainan dinamis penuh tawa, peserta belajar pentingnya saling percaya, mendengarkan instruksi, dan bergerak selaras sebagai satu kesatuan tim.">
+          <div class="card-custom galeri-clickable" style="cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="Fun Games" class="card-img-top-custom" />
+            <div class="p-3">
+              <h6 class="mb-1">Fun Games & Ice Breaking</h6>
+              <a href="https://www.google.com/maps/search/?api=1&query=Taman+Rekreasi+Selecta,+Batu,+Jawa+Timur" target="_blank" onclick="event.stopPropagation();" class="small text-primary-custom text-decoration-none d-inline-block mb-2 fw-medium"><i class="bi bi-geo-alt me-1"></i>Selecta, Kota Batu <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>
+              <p class="text-muted small mb-0">Permainan ringan penuh tawa untuk mencairkan suasana dan membangun keakraban tim.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 galeri-card-item" data-title="Leadership Camp Mahasiswa" data-location="Pujon, Malang" data-full-desc="Leadership Camp ini diikuti oleh pengurus organisasi mahasiswa di kawasan Pujon, Malang. Fokus utama kegiatan adalah pembentukan karakter pemimpin yang tangguh, kemampuan pengambilan keputusan dalam situasi tertekan, manajemen konflik, serta tanggung jawab sosial terhadap kelompok.">
+          <div class="card-custom galeri-clickable" style="cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80" alt="Leadership Camp" class="card-img-top-custom" />
+            <div class="p-3">
+              <h6 class="mb-1">Leadership Camp Mahasiswa</h6>
+              <a href="https://www.google.com/maps/search/?api=1&query=Pujon,+Malang,+Jawa+Timur" target="_blank" onclick="event.stopPropagation();" class="small text-primary-custom text-decoration-none d-inline-block mb-2 fw-medium"><i class="bi bi-geo-alt me-1"></i>Pujon, Malang <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>
+              <p class="text-muted small mb-0">Pelatihan kepemimpinan, manajemen konflik, dan kedisiplinan di alam terbuka.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 galeri-card-item" data-title="Paintball War Games" data-location="Coban Talun, Batu" data-full-desc="Arena Paintball War Games di Coban Talun menghadirkan simulasi pertempuran taktis di tengah hutan. Setiap peserta dibekali seragam loreng, rompi pelindung, google mask, serta marker paintball. Permainan ini sangat efektif melatih strategi, komunikasi cepat, dan keberanian tim.">
+          <div class="card-custom galeri-clickable" style="cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=800&q=80" alt="Paintball War Games" class="card-img-top-custom" />
+            <div class="p-3">
+              <h6 class="mb-1">Paintball War Games</h6>
+              <a href="https://www.google.com/maps/search/?api=1&query=Coban+Talun,+Batu,+Jawa+Timur" target="_blank" onclick="event.stopPropagation();" class="small text-primary-custom text-decoration-none d-inline-block mb-2 fw-medium"><i class="bi bi-geo-alt me-1"></i>Coban Talun, Batu <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>
+              <p class="text-muted small mb-0">Simulasi strategi pertempuran tim yang aman dengan perlengkapan pelindung lengkap.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 galeri-card-item" data-title="High Rope & Flying Fox" data-location="Songgoriti, Batu" data-full-desc="Wahana High Rope & Flying Fox di Songgoriti menguji adrenalin peserta di ketinggian dengan sistem pengaman ganda (double harness & carabiner). Kegiatan ini membantu peserta mengatasi rasa takut, meningkatkan kepercayaan diri, serta belajar mempercayai rekan tim yang memberi dukungan dari bawah.">
+          <div class="card-custom galeri-clickable" style="cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=800&q=80" alt="High Rope & Flying Fox" class="card-img-top-custom" />
+            <div class="p-3">
+              <h6 class="mb-1">High Rope & Flying Fox</h6>
+              <a href="https://www.google.com/maps/search/?api=1&query=Songgoriti,+Batu,+Jawa+Timur" target="_blank" onclick="event.stopPropagation();" class="small text-primary-custom text-decoration-none d-inline-block mb-2 fw-medium"><i class="bi bi-geo-alt me-1"></i>Songgoriti, Batu <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>
+              <p class="text-muted small mb-0">Tantangan ketinggian untuk melatih keberanian dan kepercayaan diri peserta.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 galeri-card-item" data-title="Amazing Race & Treasure Hunt" data-location="Kusuma Agrowisata, Batu" data-full-desc="Amazing Race & Treasure Hunt di Kusuma Agrowisata mengajak setiap kelompok berlomba menyelesaikan misi di berbagai pos rahasia. Peserta harus memecahkan teka-teki, membaca peta lokasi, dan menyelesaikan tantangan fisik ringan secara cepat dan tepat untuk menjadi pemenang.">
+          <div class="card-custom galeri-clickable" style="cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=800&q=80" alt="Amazing Race" class="card-img-top-custom" />
+            <div class="p-3">
+              <h6 class="mb-1">Amazing Race & Treasure Hunt</h6>
+              <a href="https://www.google.com/maps/search/?api=1&query=Kusuma+Agrowisata,+Batu,+Jawa+Timur" target="_blank" onclick="event.stopPropagation();" class="small text-primary-custom text-decoration-none d-inline-block mb-2 fw-medium"><i class="bi bi-geo-alt me-1"></i>Kusuma Agrowisata, Batu <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>
+              <p class="text-muted small mb-0">Kompetisi lintas pos yang memadukan navigasi, teka-teki, dan kekompakan tim.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="noGaleriResults" class="text-center py-5" style="display: none;">
+        <i class="bi bi-search fs-1 text-muted mb-3 d-block"></i>
+        <h5>Kegiatan tidak ditemukan</h5>
+        <p class="text-muted small">Coba gunakan kata kunci lain untuk mencari dokumentasi outbound.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-4">
+          <h5 class="d-flex align-items-center gap-2"><i class="bi bi-compass-fill text-accent"></i> JatimAdventure</h5>
+          <p class="small lh-lg">Provider outbound & team building terpercaya di Jawa Timur.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Navigasi</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+            <li><a href="paket.html">Paket Outbound</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Jenis Outbound</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="detail-paket.html?paket=team-building">Team Building</a></li>
+            <li><a href="detail-paket.html?paket=rafting">Rafting & Tubing</a></li>
+            <li><a href="detail-paket.html?paket=offroad">Offroad Bromo & Coban</a></li>
+            <li><a href="detail-paket.html?paket=camping">Camping & Gathering</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>Kontak Kami</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><i class="bi bi-geo-alt me-2 text-accent"></i> Jl. Raya Selecta No. 45, Batu, Jawa Timur</li>
+            <li><i class="bi bi-whatsapp me-2 text-accent"></i> +62-822-1122-1909</li>
+            <li><i class="bi bi-envelope me-2 text-accent"></i> halo@jatimadventure.id</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary opacity-25" />
+      <div class="text-center small opacity-75">&copy; 2026 JatimAdventure. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Galeri -->
+  <div class="modal fade" id="galeriModal" tabindex="-1" aria-labelledby="galeriModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-4 overflow-hidden border-0 shadow-lg">
+        <div class="modal-header border-0 pb-0">
+          <div>
+            <h5 class="modal-title fw-bold" id="galeriModalTitle">Judul Kegiatan</h5>
+            <small class="text-muted" id="galeriModalLocation"><i class="bi bi-geo-alt me-1"></i>Lokasi</small>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-3">
+          <img id="galeriModalImage" src="" alt="Detail Galeri" class="img-fluid rounded-3 w-100 mb-3" style="max-height: 400px; object-fit: cover;" />
+          <p id="galeriModalDesc" class="text-muted lh-lg mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Actions -->
+  <div class="floating-actions">
+    <button id="backToTop" class="btn-float-top" title="Kembali ke atas" aria-label="Kembali ke atas"><i class="bi bi-arrow-up fs-5"></i></button>
+    <a href="https://wa.me/6282211221909?text=Halo%20JatimAdventure,%20saya%20ingin%20bertanya" target="_blank" class="btn-float-wa" title="Chat WhatsApp" aria-label="Chat WhatsApp"><i class="bi bi-whatsapp fs-3"></i></a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.querySelectorAll('.galeri-card-item').forEach(function (item) {
+      item.addEventListener('click', function () {
+        const title = this.getAttribute('data-title');
+        const location = this.getAttribute('data-location');
+        const fullDesc = this.getAttribute('data-full-desc');
+        const imgSrc = this.querySelector('img').getAttribute('src');
+
+        document.getElementById('galeriModalTitle').textContent = title;
+        document.getElementById('galeriModalLocation').innerHTML = '<a href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(location + ', Jawa Timur') + '" target="_blank" class="text-primary-custom text-decoration-none fw-medium"><i class="bi bi-geo-alt me-1"></i>' + location + ' <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>';
+        document.getElementById('galeriModalImage').src = imgSrc;
+        document.getElementById('galeriModalDesc').textContent = fullDesc;
+
+        const modal = new bootstrap.Modal(document.getElementById('galeriModal'));
+        modal.show();
+      });
+    });
+  </script>
+</body>
+</html>
